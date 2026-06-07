@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير إجازة مرضية - Sick Leave Report</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 10mm;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tahoma', Arial, sans-serif;
+            direction: rtl;
+            background-color: #f5f5f5;
+        }
+
+        .report {
+            width: 210mm;
+            min-height: 297mm;
+            background: #fff;
+            padding: 20px;
+            margin: 20px auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header Styles */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+        }
+
+        .logo-left, .logo-right {
+            flex: 0 0 100px;
+        }
+
+        .logo-left img, .logo-right img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .center {
+            flex: 1;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .center h1 {
+            font-size: 24px;
+            color: #333;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+
+        .center h2 {
+            font-size: 18px;
+            color: #555;
+            margin: 5px 0;
+            font-weight: normal;
+        }
+
+        .center h3 {
+            font-size: 16px;
+            color: #777;
+            margin: 5px 0;
+            font-weight: normal;
+        }
+
+        /* Table Styles */
+        .report-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background: #fff;
+        }
+
+        .report-table tr {
+            border-bottom: 1px solid #d0d0d0;
+        }
+
+        .report-table td,
+        .report-table th {
+            border: 1px solid #d0d0d0;
+            padding: 12px;
+            text-align: right;
+        }
+
+        .report-table th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .report-table td {
+            color: #555;
+        }
+
+        /* Footer Styles */
+        .footer {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #d0d0d0;
+        }
+
+        .stamp-box, .signature-box {
+            text-align: center;
+            flex: 0 0 auto;
+        }
+
+        .stamp-box h4, .signature-box h4 {
+            font-size: 14px;
+            margin: 10px 0;
+            color: #333;
+        }
+
+        .stamp-box img, .signature-box img {
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            padding: 5px;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: none;
+            }
+
+            .report {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+                min-height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="report">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="logo-left">
+                <img src="logo1.png" alt="Logo 1">
+            </div>
+
+            <div class="center">
+                <h2>المؤسسة الطبية</h2>
+                <h3>Medical Center</h3>
+                <h1>تقرير إجازة مرضية</h1>
+                <h2>Sick Leave Report</h2>
+            </div>
+
+            <div class="logo-right">
+                <img src="logo2.png" alt="Logo 2">
+            </div>
+        </div>
+
+        <!-- Table Section -->
+        <table class="report-table">
+            <tr>
+                <th>رمز الإجازة</th>
+                <th>Leave ID</th>
+                <td>12345</td>
+            </tr>
+
+            <tr>
+                <th>الاسم</th>
+                <th>Name</th>
+                <td>أحمد محمد علي</td>
+            </tr>
+
+            <tr>
+                <th>رقم الهوية</th>
+                <th>National ID</th>
+                <td>1234567890</td>
+            </tr>
+
+            <tr>
+                <th>مدة الإجازة</th>
+                <th>Leave Duration</th>
+                <td>5 Days</td>
+            </tr>
+
+            <tr>
+                <th>تاريخ البداية</th>
+                <th>Start Date</th>
+                <td>2026-06-07</td>
+            </tr>
+
+            <tr>
+                <th>تاريخ النهاية</th>
+                <th>End Date</th>
+                <td>2026-06-12</td>
+            </tr>
+
+            <tr>
+                <th>السبب الطبي</th>
+                <th>Medical Reason</th>
+                <td>الإجهاد والإرهاق / Stress and Exhaustion</td>
+            </tr>
+        </table>
+
+        <!-- Footer Section -->
+        <div class="footer">
+            <div class="stamp-box">
+                <h4>الختم الرسمي</h4>
+                <h4>Official Stamp</h4>
+                <img src="stamp.png" height="120" alt="Official Stamp">
+            </div>
+
+            <div class="signature-box">
+                <h4>التوقيع</h4>
+                <h4>Signature</h4>
+                <img src="signature.png" height="80" alt="Signature">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
